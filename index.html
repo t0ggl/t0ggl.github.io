@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>t0ggl — Open-Source Projects &amp; Container Images</title>
+  <meta name="description" content="t0ggl is an independent open-source developer publishing self-hosted apps, Linux tools, Kubernetes utilities, and GHCR container images on GitHub at github.com/t0ggl.">
+  <link rel="canonical" href="https://t0ggl.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="t0ggl — Open-Source Projects">
+  <meta property="og:description" content="Self-hosted applications, Linux utilities, Kubernetes sidecars, and container images by t0ggl.">
+  <meta property="og:url" content="https://t0ggl.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "t0ggl",
+    "alternateName": "t0ggl",
+    "url": "https://t0ggl.github.io/",
+    "sameAs": [
+      "https://github.com/t0ggl"
+    ],
+    "description": "Independent open-source software projects and container images hosted at github.com/t0ggl."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "t0ggl GitHub Repositories",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "t0ggl/callimachus",
+        "url": "https://github.com/t0ggl/callimachus"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "t0ggl/andvari",
+        "url": "https://github.com/t0ggl/andvari"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "t0ggl/dictate-linux",
+        "url": "https://github.com/t0ggl/dictate-linux"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "t0ggl/kube-vpn",
+        "url": "https://github.com/t0ggl/kube-vpn"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "t0ggl/docker-http-https-echo",
+        "url": "https://github.com/t0ggl/docker-http-https-echo"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #14171a;
+      --muted: #5a6470;
+      --card: #f6f8fa;
+      --border: #d8dee4;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #8b949e;
+        --card: #161b22;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 3rem 1.25rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .tagline {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 1rem;
+    }
+    .projects {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .project {
+      padding: 1rem 1.15rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .project-title {
+      font-weight: 600;
+      font-size: 1.02rem;
+      margin: 0 0 0.25rem;
+    }
+    .project-desc {
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .project-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>t0ggl</h1>
+      <p class="tagline">Open-source projects, self-hosted applications, Linux utilities, and container images published on GitHub under <strong>t0ggl</strong>.</p>
+      <div class="links">
+        <a href="https://github.com/t0ggl" rel="me">github.com/t0ggl</a>
+        <a href="https://github.com/t0ggl?tab=repositories">Repositories</a>
+        <a href="https://github.com/t0ggl?tab=packages">GHCR Packages</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Public Repositories</h2>
+      <ul class="projects">
+        <li class="project">
+          <div class="project-title"><a href="https://github.com/t0ggl/callimachus">t0ggl/callimachus</a></div>
+          <p class="project-desc">Self-hosted eBook &amp; Audiobook manager, library organizer, and automated acquisition system.</p>
+          <div class="project-meta">
+            <a href="https://github.com/t0ggl/callimachus/pkgs/container/callimachus">ghcr.io/t0ggl/callimachus</a>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-title"><a href="https://github.com/t0ggl/andvari">t0ggl/andvari</a></div>
+          <p class="project-desc">Zero-database multi-tenant WebDAV server with a web portal for token management, client onboarding, and file browsing.</p>
+          <div class="project-meta">
+            <a href="https://github.com/t0ggl/andvari/pkgs/container/andvari">ghcr.io/t0ggl/andvari</a>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-title"><a href="https://github.com/t0ggl/dictate-linux">t0ggl/dictate-linux</a></div>
+          <p class="project-desc">Local, real-time push-to-talk dictation for Linux Wayland (Hyprland &amp; KDE).</p>
+        </li>
+        <li class="project">
+          <div class="project-title"><a href="https://github.com/t0ggl/kube-vpn">t0ggl/kube-vpn</a></div>
+          <p class="project-desc">Kubernetes-native WireGuard VPN sidecar container without Docker/Compose assumptions.</p>
+          <div class="project-meta">
+            <a href="https://github.com/t0ggl/kube-vpn/pkgs/container/kube-vpn">ghcr.io/t0ggl/kube-vpn</a>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-title"><a href="https://github.com/t0ggl/docker-http-https-echo">t0ggl/docker-http-https-echo</a></div>
+          <p class="project-desc">Docker image that echoes request data as JSON; listens on HTTP/S for debugging.</p>
+          <div class="project-meta">
+            <a href="https://github.com/t0ggl/docker-http-https-echo/pkgs/container/http-https-echo">ghcr.io/t0ggl/http-https-echo</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Official index page for <a href="https://github.com/t0ggl">t0ggl on GitHub</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
